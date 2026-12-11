@@ -1,0 +1,14 @@
+tipo_id,ramo_id,nombre,severidad
+1,1,Colisión,MODERADO
+2,1,Robo total,GRAVE
+3,1,Robo parcial,LEVE
+4,1,Daños a terceros,MODERADO
+5,2,Fallecimiento natural,GRAVE
+6,2,Fallecimiento accidental,GRAVE
+7,3,Hospitalización,GRAVE
+8,3,Consulta y estudios,LEVE
+9,3,Cirugía,GRAVE
+10,4,Incendio,GRAVE
+11,4,Robo en casa,MODERADO
+12,4,Daños por agua,LEVE
+13,4,Fenómeno natural,MODERADO

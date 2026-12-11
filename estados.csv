@@ -1,0 +1,33 @@
+estado_id,nombre,region
+1,Aguascalientes,OCCIDENTE
+2,Baja California,NORTE
+3,Baja California Sur,NORTE
+4,Campeche,SURESTE
+5,Chiapas,SUR
+6,Chihuahua,NORTE
+7,Ciudad de México,CENTRO
+8,Coahuila,NORTE
+9,Colima,OCCIDENTE
+10,Durango,NORTE
+11,Estado de México,CENTRO
+12,Guanajuato,OCCIDENTE
+13,Guerrero,SUR
+14,Hidalgo,CENTRO
+15,Jalisco,OCCIDENTE
+16,Michoacán,OCCIDENTE
+17,Morelos,CENTRO
+18,Nayarit,OCCIDENTE
+19,Nuevo León,NORTE
+20,Oaxaca,SUR
+21,Puebla,CENTRO
+22,Querétaro,CENTRO
+23,Quintana Roo,SURESTE
+24,San Luis Potosí,OCCIDENTE
+25,Sinaloa,NORTE
+26,Sonora,NORTE
+27,Tabasco,SURESTE
+28,Tamaulipas,NORTE
+29,Tlaxcala,CENTRO
+30,Veracruz,SURESTE
+31,Yucatán,SURESTE
+32,Zacatecas,OCCIDENTE

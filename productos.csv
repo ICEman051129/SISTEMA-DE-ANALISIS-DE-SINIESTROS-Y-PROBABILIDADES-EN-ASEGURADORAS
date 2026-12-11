@@ -1,0 +1,10 @@
+producto_id,ramo_id,nombre,prima_base,tasa_prima,suma_asegurada_max,deducible_pct
+1,1,Auto Básico RC,2500,0.004000,300000,0.1000
+2,1,Auto Amplia,4500,0.018000,600000,0.0500
+3,1,Auto Premium,7000,0.022000,1200000,0.0300
+4,2,Vida Temporal 1 Año,800,0.000000,5000000,0.0000
+5,2,Vida Familiar,1200,0.000000,3000000,0.0000
+6,3,GM Individual Básico,6500,0.001600,3000000,0.1000
+7,3,GM Individual Plus,9000,0.001500,10000000,0.0500
+8,4,Hogar Esencial,1500,0.003000,2000000,0.0500
+9,4,Hogar Integral,2200,0.004000,5000000,0.0300

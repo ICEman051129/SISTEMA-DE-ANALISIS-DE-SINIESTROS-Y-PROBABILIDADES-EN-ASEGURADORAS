@@ -1,0 +1,78 @@
+siniestro_id,poliza_id,tipo_id,ajustador_id,fecha_ocurrencia,fecha_reporte,monto_reclamado,monto_aprobado,estatus,descripcion
+1,275,11,6,2023-05-05,2023-05-05,17850.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+2,165,4,1,2023-07-03,2023-07-11,30600.00,26474.20,APROBADO,Responsabilidad civil por daños a terceros
+3,40,8,4,2023-07-29,2023-08-03,1900.00,1741.28,PAGADO,Consultas y estudios de laboratorio
+4,134,3,2,2023-10-03,2023-10-11,4900.00,4646.62,PAGADO,Robo de autopartes
+5,264,13,6,2023-10-13,2023-10-14,15700.00,14249.78,PAGADO,Daños por lluvia/granizo/sismo
+6,264,13,6,2023-10-23,2023-10-27,186350.00,167094.08,PAGADO,Daños por lluvia/granizo/sismo
+7,170,1,1,2023-11-14,2023-11-18,23150.00,20677.35,PAGADO,Choque con otro vehículo
+8,307,1,2,2023-12-17,2023-12-17,37800.00,33295.37,PAGADO,Choque con otro vehículo
+9,244,1,2,2024-01-22,2024-01-25,14650.00,13580.97,PAGADO,Choque con otro vehículo
+10,59,1,1,2024-02-02,2024-02-04,34150.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+11,380,8,4,2024-02-04,2024-02-09,5850.00,5272.96,PAGADO,Consultas y estudios de laboratorio
+12,224,1,1,2024-02-23,2024-03-02,19650.00,18814.62,PAGADO,Choque con otro vehículo
+13,34,11,6,2024-04-18,2024-04-20,46950.00,43155.13,PAGADO,Robo con violencia en casa habitación
+14,47,3,1,2024-05-06,2024-05-12,3950.00,3539.71,PAGADO,Robo de autopartes
+15,283,8,4,2024-05-06,2024-05-06,2100.00,1956.90,PAGADO,Consultas y estudios de laboratorio
+16,107,4,1,2024-05-16,2024-05-20,75700.00,64192.09,PAGADO,Responsabilidad civil por daños a terceros
+17,364,1,1,2024-05-23,2024-05-23,18900.00,17491.76,PAGADO,Choque con otro vehículo
+18,65,8,5,2024-06-07,2024-06-07,5350.00,4681.49,PAGADO,Consultas y estudios de laboratorio
+19,216,11,6,2024-08-19,2024-08-26,77100.00,71174.79,PAGADO,Robo con violencia en casa habitación
+20,389,8,4,2024-08-28,2024-08-30,5050.00,4449.10,PAGADO,Consultas y estudios de laboratorio
+21,218,1,2,2024-09-17,2024-09-20,17050.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+22,160,1,2,2024-09-19,2024-09-22,34800.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+23,56,4,1,2024-09-24,2024-09-25,10300.00,9747.22,PAGADO,Responsabilidad civil por daños a terceros
+24,168,13,6,2024-10-03,2024-10-17,70250.00,63679.17,PAGADO,Daños por lluvia/granizo/sismo
+25,108,13,6,2024-10-23,2024-10-23,106700.00,99084.29,PAGADO,Daños por lluvia/granizo/sismo
+26,192,6,3,2024-10-31,2024-10-31,500000.00,484650.00,APROBADO,Fallecimiento por accidente
+27,1,1,2,2024-11-02,2024-11-04,18450.00,15416.08,PAGADO,Choque con otro vehículo
+28,77,8,5,2024-11-27,2024-11-28,4100.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+29,161,1,2,2024-12-23,2024-12-25,24200.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+30,139,8,4,2025-01-12,2025-01-15,2350.00,1952.78,PAGADO,Consultas y estudios de laboratorio
+31,81,8,4,2025-01-16,2025-01-18,2250.00,1968.10,PAGADO,Consultas y estudios de laboratorio
+32,245,4,2,2025-01-19,2025-01-20,328500.00,297969.21,PAGADO,Responsabilidad civil por daños a terceros
+33,230,3,2,2025-02-20,2025-02-21,8000.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+34,167,8,5,2025-02-24,2025-02-26,8250.00,7285.74,PAGADO,Consultas y estudios de laboratorio
+35,24,4,2,2025-02-28,2025-03-06,23750.00,21961.65,PAGADO,Responsabilidad civil por daños a terceros
+36,214,13,6,2025-04-17,2025-04-17,8750.00,8031.54,PAGADO,Daños por lluvia/granizo/sismo
+37,117,3,1,2025-05-12,2025-05-13,4950.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+38,158,4,2,2025-06-03,2025-06-17,10450.00,9722.00,PAGADO,Responsabilidad civil por daños a terceros
+39,83,1,2,2025-06-09,2025-06-09,41600.00,36480.91,PAGADO,Choque con otro vehículo
+40,66,3,2,2025-06-12,2025-06-20,8100.00,7281.87,PAGADO,Robo de autopartes
+41,158,1,1,2025-06-18,2025-06-19,23900.00,22321.29,PAGADO,Choque con otro vehículo
+42,7,1,1,2025-07-18,2025-07-23,29500.00,27599.02,PAGADO,Choque con otro vehículo
+43,62,3,1,2025-07-21,2025-07-22,6100.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+44,161,3,1,2025-08-04,2025-08-05,7950.00,7153.73,PAGADO,Robo de autopartes
+45,196,9,4,2025-08-23,2025-08-29,127150.00,113653.66,APROBADO,Intervención quirúrgica programada
+46,66,1,1,2025-09-02,2025-09-07,48150.00,43375.40,PAGADO,Choque con otro vehículo
+47,338,1,1,2025-11-02,2025-11-03,47050.00,41654.78,PAGADO,Choque con otro vehículo
+48,284,7,5,2025-11-11,2025-11-14,50000.00,43605.00,PAGADO,Hospitalización por padecimiento cubierto
+49,66,3,1,2025-12-22,2025-12-22,8200.00,,EN_REVISION,Robo de autopartes
+50,11,1,1,2026-01-05,2026-01-07,20050.00,18361.79,PAGADO,Choque con otro vehículo
+51,398,3,1,2026-01-08,2026-01-13,6350.00,5817.14,PAGADO,Robo de autopartes
+52,135,2,2,2026-01-28,2026-01-29,217800.00,199171.57,PAGADO,Robo total del vehículo
+53,220,8,4,2026-02-07,2026-02-09,1250.00,1090.91,PAGADO,Consultas y estudios de laboratorio
+54,258,1,2,2026-02-21,2026-02-27,34100.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+55,187,9,5,2026-03-12,2026-03-12,350600.00,311886.75,PAGADO,Intervención quirúrgica programada
+56,12,1,1,2026-04-02,2026-04-04,40550.00,36646.45,PAGADO,Choque con otro vehículo
+57,396,12,6,2026-04-12,2026-04-28,13750.00,12810.67,PAGADO,Fuga de agua en instalación
+58,340,1,1,2026-04-24,2026-04-24,47650.00,40462.00,APROBADO,Choque con otro vehículo
+59,197,4,1,2026-05-06,2026-05-06,48000.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+60,276,3,1,2026-05-19,2026-05-21,5250.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+61,255,1,2,2026-06-01,2026-06-03,23950.00,20440.61,PAGADO,Choque con otro vehículo
+62,290,4,1,2026-06-20,2026-06-22,44950.00,,EN_REVISION,Responsabilidad civil por daños a terceros
+63,4,9,4,2026-06-21,2026-06-21,187500.00,167295.00,PAGADO,Intervención quirúrgica programada
+64,74,1,2,2026-06-26,2026-07-06,22900.00,22044.18,PAGADO,Choque con otro vehículo
+65,383,8,5,2026-06-27,2026-06-27,2050.00,1861.81,PAGADO,Consultas y estudios de laboratorio
+66,387,7,4,2026-07-01,2026-07-03,155100.00,131577.53,PAGADO,Hospitalización por padecimiento cubierto
+67,198,1,1,2026-07-17,2026-07-26,19200.00,,RECHAZADO,Rechazado: exclusión de cobertura o documentación insuficiente
+68,337,12,6,2026-07-21,2026-07-23,12500.00,11504.50,PAGADO,Fuga de agua en instalación
+69,136,8,5,2026-08-04,2026-08-05,2250.00,2039.39,PAGADO,Consultas y estudios de laboratorio
+70,135,1,2,2026-08-12,2026-08-23,70300.00,65743.15,PAGADO,Choque con otro vehículo
+71,367,1,1,2026-08-19,2026-08-23,8350.00,,EN_REVISION,Choque con otro vehículo
+72,187,8,4,2026-08-26,2026-08-29,1500.00,1358.60,PAGADO,Consultas y estudios de laboratorio
+73,41,8,5,2026-09-11,2026-09-16,1200.00,1009.58,PAGADO,Consultas y estudios de laboratorio
+74,351,9,4,2026-09-16,2026-09-22,163700.00,144398.13,PAGADO,Intervención quirúrgica programada
+75,169,1,1,2026-09-25,2026-10-12,24850.00,,EN_REVISION,Choque con otro vehículo
+76,5,9,4,2026-10-04,2026-10-04,391750.00,,EN_REVISION,Intervención quirúrgica programada
+77,349,1,1,2026-11-02,2026-11-03,52250.00,43441.70,APROBADO,Choque con otro vehículo
